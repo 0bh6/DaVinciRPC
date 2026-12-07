@@ -2,10 +2,10 @@
 *Discord Rich Presence (RPC) for Davinci Resolve (Works for Free & Studio version) written in python.* 
 
 ## How does it look like?
-<img width="394" height="141" alt="image" src="https://github.com/user-attachments/assets/c662ce5f-4ba5-4849-ba30-fa92da9184ce" /> <img width="386" height="135" alt="image" src="https://github.com/user-attachments/assets/65212aae-ee63-4c0a-8d80-e4d8e0b194a0" /> <img width="388" height="138" alt="image" src="https://github.com/user-attachments/assets/936be7c0-2411-4df0-923a-1fd224ae1ea5" /> <img width="389" height="135" alt="image" src="https://github.com/user-attachments/assets/4213fb0b-91c9-41f4-891b-0f70e73cd3e0" />
+<img width="394" height="141" alt="image" src="https://github.com/user-attachments/assets/ee1fb18c-3330-4778-80c7-2ff91333f6fb" /> <img width="386" height="135" alt="image" src="https://github.com/user-attachments/assets/13f38538-a306-414f-9e82-03bf39364b92" /> <img width="388" height="138" alt="image" src="https://github.com/user-attachments/assets/eb9a5708-d2c8-4089-bc8f-2d899e78a483" /> <img width="389" height="135" alt="image" src="https://github.com/user-attachments/assets/88de8b3d-f61f-4d35-8bdf-abc2096758a1" />
 
 ## How do I use it?
-- Download DavinciRPC [here](https://github.com/0bh6/DavinciRPC/releases/download/v1.0/DavinciRPC.exe).
+- Download DavinciRPC [here](https://github.com/0bh6/DaVinciRPC/releases/download/1.00/DavinciRPC.exe).
 - Run DavinciRPC.exe and you're set!
 
 ## Info:
@@ -13,7 +13,8 @@
 - DavinciRPC is completely safe and does not contain any virus.
 - If you don't want to run the exe everytime you boot up your pc, feel free to add it to your startup folder. (Win + R ; paste "shell:startup" and drag DavinciRPC.exe in the folder.)
 - You can enable or disable DavinciRPC by opening the hidden icons in the Windows taskbar, just click the little arrow (^) and find the DavinciRPC icon.
- <img width="538" height="247" alt="image" src="https://github.com/user-attachments/assets/b6f25970-0e28-4f9a-a077-ffdc45999643" />
+ <img width="538" height="247" alt="image" src="https://github.com/user-attachments/assets/8185aa22-3cdf-4084-a05d-7ec5ea512fa6" />
+
 
 ## Need Help?
 
